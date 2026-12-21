@@ -1,0 +1,5 @@
+beautifulsoup4==4.*
+google-genai==3.*
+markdownify==1.*
+python-dotenv==1.*
+requests==2.*
