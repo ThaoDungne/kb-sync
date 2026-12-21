@@ -1,2 +1,4 @@
 -r requirements.txt
+fastapi==0.*
 pytest==8.*
+uvicorn==0.*
